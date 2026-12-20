@@ -141,13 +141,7 @@ Where `n` represents complaints and `t` represents repair teams.
 
 CivicFlow is developed as a **C++ Data Structures and Algorithms semester project** to demonstrate the practical application of DSA in community problem-solving.
 
-## 👨‍💻 Contributors
 
-Add your project team members here:
-
-- Your Name — Developer
-- Team Member 2
-- Team Member 3
 
 ## 📜 License
 
